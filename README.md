@@ -13,7 +13,11 @@ Dự án thực hiện kiểm thử API cho ứng dụng RealWorld Conduit. Mụ
 *   **Language/Framework:** JavaScript (cho phần automation sắp tới).
 *   **Management:** GitHub Actions (để chạy test tự động).
 
-## 4. Key Results & Bug Reports
+## 4. Documentation & Resources
+Đây là kho tài liệu chi tiết cho toàn bộ quá trình kiểm thử của dự án:
+- 📄 [👉 Truy cập Test Case chi tiết trên Google Sheets](https://docs.google.com/spreadsheets/d/1xwvonwsJyyd1zNK0yFHIpeqHBnji4_Ce5jwpf6ah-Xo/edit?usp=drive_link)
+
+## 5. Key Results & Bug Reports
 ### REG_02: Lỗ hổng trùng lặp Email (Duplicate Email)
 
 > **Severity**: Critical | **Priority**: High | **Status**: Open
@@ -93,5 +97,5 @@ ART_GET_04: API returns 200 OK instead of 404 for invalid slug</b></summary>
 
 ---
 
-## 5. How to Run
+## 6. How to Run
 Hướng dẫn cài đặt và chạy bộ test này trên máy local.
