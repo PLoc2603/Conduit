@@ -35,8 +35,8 @@ Dự án thực hiện kiểm thử API cho ứng dụng RealWorld Conduit. Mụ
 - **Database:** Thêm ràng buộc `UNIQUE` cho trường `email` trong bảng `users`.
 
 #### 5. Bằng chứng (Evidence)
-![Test Case Definition](images/image_0473a0.png)
-![Actual Response](images/image_047ac6.png)
+![Test Case Definition](images/case_REG_02.png)
+![Actual Response](images/bug_REG_02.png)
 
 ---
 
@@ -61,8 +61,8 @@ Dự án thực hiện kiểm thử API cho ứng dụng RealWorld Conduit. Mụ
 - **Frontend/Backend Sync:** Đảm bảo cả hai phía đều kiểm tra định dạng email để tránh lãng phí request đến Server.
 
 #### 5. Bằng chứng (Evidence)
-- **Test Case Definition:** [image_0a2a05.png]
-- **Actual Response:** [image_0a2adc.png]
+![Test Case Definition](images/case_REG_06.png)
+![Actual Response](images/bug_REG_06.png)
 
 ---
 
@@ -88,8 +88,10 @@ ART_GET_04: API returns 200 OK instead of 404 for invalid slug</b></summary>
 - **Backend Logic:** Đảm bảo controller phân biệt rõ ràng giữa endpoint "lấy danh sách" và "lấy chi tiết".
 
 #### 5. Bằng chứng (Evidence)
-- **Test Case Requirement:** [image_0a8c1a.png]
-- **Actual Response:** [image_0a8bf5.png]
+![Test Case Definition](images/case_ART_GET_04.png)
+![Actual Response](images/bug_ART_GET_04.png)
+
+---
 
 ## 5. How to Run
 Hướng dẫn cài đặt và chạy bộ test này trên máy local.
