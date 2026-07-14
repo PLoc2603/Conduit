@@ -2,10 +2,23 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Article Management Module', () => {
 
+  test.beforeEach(async ({ page }) => {
+    await page.goto('https://demo.realworld.show/login');
+  });
+
+  test('User can login with valid credentials', async ({ page }) => {
+    // Fill thông tin (Thay thế bằng tài khoản thật của bạn)
+    await page.getByPlaceholder('Email').fill('loc123@gmail.com');
+    await page.getByPlaceholder('Password').fill('loc12345');
+    await page.getByRole('button', { name: 'Sign in' }).click();
+
+    // Kiểm tra xem sau khi login có quay về trang chủ không
+    await expect(page).toHaveURL(/.show/); // Kiểm tra URL chứa dấu #
+  });
   // Giả sử bạn đã đăng nhập ở một file khác, hoặc bạn thêm  ở đây
   test.beforeEach(async ({ page }) => {
     // Điều hướng vào trang tạo bài viết
-    await page.goto('https://demo.realworld.io/#/editor');
+    await page.goto('https://demo.realworld.show/articles');
   });
 
   test('User can create a new article', async ({ page }) => {
@@ -25,7 +38,7 @@ test.describe('Article Management Module', () => {
 
   test('User can delete an article', async ({ page }) => {
     // Để xóa được, bạn cần vào trang cá nhân hoặc list bài viết
-    await page.goto('https://demo.realworld.io/#/@your_username'); // Thay username của bạn
+    await page.goto('https://demo.realworld.show/phucloc'); // Thay username của bạn
     
     // Click vào bài viết đầu tiên
     await page.locator('.preview-link').first().click();
